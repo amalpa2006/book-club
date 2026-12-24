@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Club</title>
+</head>
+<body>
+    <header>
+        <h1>Book Club</h1>
+        <nav><a href="#about">About</a>
+             <a href="#books">Books</a>
+             <a href="#join">Join</a>
+            </nav>
+    </header>
+    <main>
+        <section id="about">
+            <h2>About</h2>
+            <p>Lorem ipsum dolor sit amet consectetur <strong>adipisicing elit</strong> . Nostrum officia, repellendus, sunt iste nam quidem delectus suscipit maxime cum pariatur expedita quis temporibus facere odit <br>
+             voluptatem sit voluptas voluptate nemo explicabo animi perferendis voluptatum optio! Tempore veniam culpa incidunt est cupiditate officia reprehenderit officiis et voluptatibus doloremque ea, provident molestiae.</p>
+
+             <h3>How to join</h3>
+             <ol>
+                <li>login the page</li>
+                <li>select your book</li>
+                <li>contact our staff through whatsapp</li>
+             </ol>
+        </section>
+        <section id="books">
+            <h2>Books</h2>
+            <ul class="book-list">
+                <li>The Blue Boat</li>
+                <li>Night Train</li>
+                <li>Small Steps</li>
+                <li>Hidden River</li>
+            </ul>
+            <img src="images/sahara.jpeg" alt="images not load">
+            <table border="1">
+                <caption>Reading plan</caption>
+                <tr>
+                    <th>Week</th>
+                    <th>Book</th>
+                    <th>Pages</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>The Blue Boat</td>
+                    <td>120</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Night Train</td>
+                    <td>340</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Small Steps</td>
+                    <td>90</td>
+                </tr>
+            </table>
+        </section>
+        <section id="join">
+            <h2>Join</h2>
+            <form id="join-form">
+                <label for="name">Name</label>
+                <input type="text" id="name" placeholder="Enter your name">
+                <br>
+
+                <label for="email">Email</label>
+                <input type="email" id="Email" placeholder="Enter your email">
+                <br>
+
+                <label for="genre">Favourite genre</label>
+                <select name="genre" id="genre">
+                    <option value="fiction">Fiction</option>
+                    <option value="science">Science</option>
+                    <option value="history">History</option>
+                </select>
+                <br>
+                <p>How often do you read?</p>
+
+
+                <input type="radio" id="monthly" name="frequency" value="monthly">
+                <label for="Weekly">Weekly</label>
+
+                <input type="radio" id="monthly" name="frequency" value="monthly">
+                <label for="monthly">Monthly</label>
+                <br>
+
+                <button type="submit">Join</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+</html>
