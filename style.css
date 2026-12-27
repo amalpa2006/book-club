@@ -1,0 +1,88 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    overflow-x: hidden;
+}
+h1,h2,h3,a{
+    color: #6366f1;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+.title{
+    margin: 0;
+}
+nav{
+    display: flex;
+    gap: 16px;
+}
+nav a{
+    text-decoration: none;
+}
+nav a:hover{
+    text-decoration: underline;
+}
+.book-list{
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+.book-list li{
+    border: 1px solid #6366f1;
+    padding: 16px;
+    border-radius: 8px;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+th, td {
+    border: 1px solid #6366f1;
+    padding: 12px;
+    text-align: left;
+}
+#join-form {
+    width: 100%;
+    max-width: 400px;
+}
+#join-form label {
+    display: block;
+    margin-top: 16px;
+;
+}
+#join-form input,
+#join-form select {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+    margin-top: 5px;
+}
+#join-form button {
+    background-color: #6366f1;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    margin-top: 16px;
+    cursor: pointer;
+}
+#join-form button:hover {
+    background-color: #32105e;
+}
+
+@media(min-width:600px){
+    .book-list{
+        grid-template-columns: repeat(2,1fr);
+    }
+}

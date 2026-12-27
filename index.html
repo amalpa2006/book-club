@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Book Club</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
@@ -60,37 +61,39 @@
             </table>
         </section>
         <section id="join">
-            <h2>Join</h2>
-            <form id="join-form">
-                <label for="name">Name</label>
-                <input type="text" id="name" placeholder="Enter your name">
-                <br>
+    <h2>Join</h2>
 
-                <label for="email">Email</label>
-                <input type="email" id="Email" placeholder="Enter your email">
-                <br>
+    <form id="join-form">
 
-                <label for="genre">Favourite genre</label>
-                <select name="genre" id="genre">
-                    <option value="fiction">Fiction</option>
-                    <option value="science">Science</option>
-                    <option value="history">History</option>
-                </select>
-                <br>
-                <p>How often do you read?</p>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name"
+        placeholder="Enter your name" required>
 
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email"
+        placeholder="Enter your email" required>
 
-                <input type="radio" id="monthly" name="frequency" value="monthly">
-                <label for="Weekly">Weekly</label>
+        <label for="genre">Favourite genre</label>
+        <select id="genre" name="genre">
+            <option value="fiction">Fiction</option>
+            <option value="science">Science</option>
+            <option value="history">History</option>
+        </select>
 
-                <input type="radio" id="monthly" name="frequency" value="monthly">
-                <label for="monthly">Monthly</label>
-                <br>
+        <p>How often do you read?</p>
 
-                <button type="submit">Join</button>
-            </form>
-        </section>
-    </main>
+        <div class="radio-group">
+            <input type="radio" id="weekly" name="frequency" value="weekly">
+            <label for="weekly">Weekly</label>
+
+            <input type="radio" id="monthly" name="frequency" value="monthly">
+            <label for="monthly">Monthly</label>
+        </div>
+
+        <button type="submit">Join</button>
+
+    </form>
+</section>
     <footer>
 
     </footer>
